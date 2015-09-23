@@ -13,8 +13,8 @@ These functions all run on synthetic data provided with this project, but may in
 ###Student Record Table
 
 This includes one-time information about a student: major, gender, etc. This is one line per student.
-**ANONID**: Anonymous ID of the student, used to merge with columns of the student course table.  
-**ADMIT_TERM**: Term of admission. Terms are have be re-numbered to preserve anonymity. The same consistent numbering convention is used for all “TERM” fields.  
+**ANONID**: Anonymous ID of the student, used to merge with columns of the student course table.    
+**ADMIT_TERM**: Term of admission. Terms are have be re-numbered to preserve anonymity. The same consistent numbering convention is used for all “TERM” fields.    
 **HSGPA**:  HSGPA as recomputed by admissions. Note that this contains ‘0’ as well, whose meaning is unclear.  
 **LAST_ACT_MATH_SCORE**: Imputed ACT MATH SCORE (Galina can you confirm this?)  
 **LAST_ACT_ENGL_SCORE**: “”  
