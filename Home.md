@@ -3,7 +3,7 @@ Welcome to the pla-devel wiki!
 This project contains code and data associated with Practical Learning Analytics. To start, it is intended for sharing of code and data within the group of local developers. It may eventually branch off to the actual MOOC project or be set up to simply fork to a repository that will be accessible to MOOC participants.
 
 # Organization
-A body of code and data tables form the basis of this project.
+A body of code and data tables (student.course.csv, student.record.csv and see below) form the basis of this project.
 
 ##Code
 Content of the code is driven by an initial list of questions address by the course. Several advanced analyses which overlap with these questions are also included. The code will ultimately be delivered as a set of files, although it may turn out that it is best to just merge all files into one. Certainly the simplest of these questions may be easily coded and merge into the master analysis. Everything is written in R, and we make use of R packages `gplots, treemap,` and `optmatch` which are called using `library()` in R, but must be [installed from the command line](https://stat.ethz.ch/R-manual/R-devel/library/utils/html/install.packages.html) or [Rstudio](https://www.youtube.com/watch?v=u1r5XTqrCTQ) locally if they are not already.
