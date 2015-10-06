@@ -43,7 +43,7 @@ Once you have a local copy of these .R files, you can cut-and-paste the commands
 
 
 ##Data
-These functions all run on synthetic data provided with this project, but may in principle be run on similarly-formatted data on local user data. The data come in two tables: a student-course table and student-record table.
+These functions all run on synthetic data provided with this project, but may in principle be run on similarly-formatted data on local user data. The data come in two tables: a student-course table (`student.course.csv`) and student-record table (`student.record.csv`).
 
 ###Student Record Table
 
