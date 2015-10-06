@@ -4,8 +4,43 @@ This project contains code and data associated with Practical Learning Analytics
 
 # Organization
 A body of code and data tables form the basis of this project.
+
 ##Code
 Content of the code is driven by an initial list of questions address by the course. Several advanced analyses which overlap with these questions are also included. The code will ultimately be delivered as a set of files, although it may turn out that it is best to just merge all files into one. Certainly the simplest of these questions may be easily coded and merge into the master analysis. Everything is written in R, and we make use of R packages `gplots, treemap,` and `optmatch` which are called using `library()` in R, but must be [installed from the command line](https://stat.ethz.ch/R-manual/R-devel/library/utils/html/install.packages.html) or [Rstudio](https://www.youtube.com/watch?v=u1r5XTqrCTQ) locally if they are not already.
+
+Once you have a local copy of these .R files, you can cut-and-paste the commands (in gray) below. You'll need to change the paths (e.g. "~/aim-analytics/PLA-MOOC/) to reflect your local organization. 
+
+**`grade.penalty.module.R`**: This does course-by-course grade penalty analysis, exploring in which courses grade penalties are large and for which students they are large. It also has options to using regression and matching to try to isolate particular effects. _Ex: What is the grade penalty in Physics 135 and is it different between genders? Are there differences after matching or regression?_ Note that this makes use of the `optmatch` package. Run these commands in R (replacing the paths as needed!):
+
+1. `R> sr <- read.csv("~/aim-analytics/PLA-MOOC/student.record.csv")`
+2. `R> sc <- read.csv("~/aim-analytics/PLA-MOOC/student.course.csv")`
+3. `R> source('~/aim-analytics/PLA-MOOC/grade.penalty.module.R')`
+4. `R> out <- grade.penalty(sr,sc,'PHYSICS',135,GROUP='GENDER',REGRESSION=TRUE,MATCHING=TRUE,PDF=FALSE)`
+
+**`course.persistence.module.R`**: This does course-to-course persistence analysis: given the grade a student received in a course, what is the probability they took another course?. _Ex: What is the probability that a student that got a B in Physics 140 (Physics I) later took Physics 240 (Physics II)?_ Run these commands in R (replacing the paths as needed!):
+
+1. `R> sr <- read.csv("~/aim-analytics/PLA-MOOC/student.record.csv")`
+2. `R> sc <- read.csv("~/aim-analytics/PLA-MOOC/student.course.csv")`
+3. `R> source('~/aim-analytics/PLA-MOOC/course.persistence.module.R')`
+4. `R> hh <- course.persistence.setup(sr,sc,'PHYSICS','PHYSICS',140,240,TITLE='Physics 140 -- > 240: Gender',PDF=TRUE)`
+5. `R> hh <- course.persistence.setup(sr,sc,'PHYSICS','PHYSICS',140,240,TYPE='MAJOR1_DEPT',
+                                               GROUP1='Physics Department',GROUP2='Chemistry Department',
+                                               TITLE='Physics 140 -- > 240: MAJOR',PDF=FALSE)`
+
+**`course.pathways.treemaps.R`**: This asks two sets of questions. First, for some course of interest, which courses did students take before, during, and after that course and what kinds of grades did they get? And second, what were the eventual majors of those students? _Ex: What courses did students take before, during, and after Physics 140, and what were there eventual majors? This makes use of the `treemap` package._ Run these commands in R (replacing the paths as needed!):
+
+1. `R> sr <- read.csv("~/aim-analytics/PLA-MOOC/student.record.csv")`
+2. `R> sc <- read.csv("~/aim-analytics/PLA-MOOC/student.course.csv")`
+3. `R> source('~/aim-analytics/PLA-MOOC/course.pathways.treemaps.R')`
+4. `R> course.pathway.treemaps(sr,sc,"PHYSICS",140,TERM_RANGE=c(100,156), PDF=FALSE)`
+
+**`course.pathways.barplots.R`**: This asks two sets of questions. First, for some course of interest, which courses did students take before, during, and after that course and what kinds of grades did they get? And second, what were the eventual majors of those students? This is basically an alternative visualization of the data rendered by `course.pathways.treemaps.R`. _Ex: What courses did students take before, during, and after Physics 140, and what were there eventual majors?_ Run these commands in R (replacing the paths as needed!):
+
+1. `R> sr <- read.csv("~/aim-analytics/PLA-MOOC/student.record.csv")`
+2. `R> sc <- read.csv("~/aim-analytics/PLA-MOOC/student.course.csv")`
+3. `R> source('~/aim-analytics/PLA-MOOC/course.pathways.treemaps.R')`
+4. `R> course.pathway.treemaps(sr,sc,"PHYSICS",140,TERM_RANGE=c(100,156), PDF=FALSE)`
+
 
 ##Data
 These functions all run on synthetic data provided with this project, but may in principle be run on similarly-formatted data on local user data. The data come in two tables: a student-course table and student-record table.
