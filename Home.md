@@ -47,6 +47,8 @@ These functions all run on synthetic data provided with this project, but may in
 
 ###Student Record Table
 
+[TO ADD IN: RANGES, POSSIBLE VALUES FOR EACH]
+
 This includes one-time information about a student: major, gender, etc. This is one line per student.  
 **ANONID**: Anonymous ID of the student, used to merge with columns of the student course table.    
 **ADMIT_TERM**: Term of admission. Terms are have be re-numbered to preserve anonymity. The same consistent numbering convention is used for all “TERM” fields.    
