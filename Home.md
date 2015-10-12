@@ -80,9 +80,7 @@ Courses taken by a student and grade received are recorded here. This may be mul
 **SUBJECT**: Subject area of course.  
 **CATALOG_NBR**: Catalog number of the course.  
 **GRD_PTS_PER_UNIT**: Discrete numerical field ranging from 0-4, indicating the grade received.  
-**GRD_PTS_PER_UNIT_imp.1**: Imputed grade. This will be kept in place of the previous field when the data are distrubted.  
-**GPAO**: GPAO  
-**GPAO_imp.1**: Imputed GPAO.  
+**GPAO**: Grade point in other classes.  
 **CUM_GPA**: Actual CUM_GPA as of the term the course was taken.  
 **DIV**: The division (science, humanities, etc.) of the SUBJECT.  
 **ANON_INSTR_ID**: Anonymized instructor ID. I haven’t used this field much yet.  
