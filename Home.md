@@ -53,7 +53,7 @@ This includes one-time information about a student: major, gender, etc. This is 
 **ANONID**: Anonymous ID of the student, used to merge with columns of the student course table.    
 **ADMIT_TERM**: Term of admission. Terms are have be re-numbered to preserve anonymity. The same consistent numbering convention is used for all “TERM” fields.    
 **HSGPA**:  HSGPA as recomputed by admissions. Note that this contains ‘0’ as well, whose meaning is unclear.  
-**LAST_ACT_MATH_SCORE**: Imputed ACT MATH SCORE (Galina can you confirm this?)  
+**LAST_ACT_MATH_SCORE**: ACT Math Score.  
 **LAST_ACT_ENGL_SCORE**: “”  
 **LAST_ACT_READ_SCORE**: “”  
 **LAST_ACT_SCIRE_SCORE**: “”  
