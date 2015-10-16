@@ -63,6 +63,7 @@ This includes one-time information about a student: major, gender, etc. This is 
 **MAJOR2_DESCR**: Full name of second undergraduate major degree.  
 **MAJOR3_DESCR**: Full name of third undergraduate major degree.  
 **MAJOR1_TERM**: The term that MAJOR1 was received, otherwise NA. Degree data become incomplete before TERM 80. Note that degree information goes back to at least TERM 10.
+
 **MAJOR2_TERM**: The term that MAJOR2 was received, otherwise NA.  
 **MAJOR3_TERM**: The term that MAJOR3 was received, otherwise NA.  
 **MAJOR1_DEPT**: The department that awarded MAJOR1. This collapses some rare majors and may be preferable for anonymity.  
