@@ -47,11 +47,9 @@ These functions all run on synthetic data provided with this project, but may in
 
 ###Student Record Table
 
-[TO ADD IN: RANGES, POSSIBLE VALUES FOR EACH]
-
 This includes one-time information about a student: major, gender, etc. This is one line per student.  
 **ANONID**: Anonymous ID of the student, used to merge with columns of the student course table.    
-**ADMIT_TERM**: Term of admission. Terms are have be re-numbered to preserve anonymity. The same consistent numbering convention is used for all “TERM” fields.    
+**ADMIT_TERM**: Term of admission. Terms are have be re-numbered to preserve anonymity. The same consistent numbering convention is used for all “TERM” fields. These TERMS go back to TERM=53. 
 **HSGPA**:  HSGPA as recomputed by admissions. Note that this contains ‘0’ as well, whose meaning is unclear.  
 **LAST_ACT_MATH_SCORE**: ACT Math Score.  
 **LAST_ACT_ENGL_SCORE**: “”  
@@ -64,7 +62,7 @@ This includes one-time information about a student: major, gender, etc. This is 
 **MAJOR1_DESCR**: Full name of first undergraduate major degree.  
 **MAJOR2_DESCR**: Full name of second undergraduate major degree.  
 **MAJOR3_DESCR**: Full name of third undergraduate major degree.  
-**MAJOR1_TERM**: The term that MAJOR1 was received, otherwise NA.  
+**MAJOR1_TERM**: The term that MAJOR1 was received, otherwise NA. Degree data become incomplete before TERM 80. Note that degree information goes back to at least TERM 10.
 **MAJOR2_TERM**: The term that MAJOR2 was received, otherwise NA.  
 **MAJOR3_TERM**: The term that MAJOR3 was received, otherwise NA.  
 **MAJOR1_DEPT**: The department that awarded MAJOR1. This collapses some rare majors and may be preferable for anonymity.  
@@ -84,4 +82,4 @@ Courses taken by a student and grade received are recorded here. This may be mul
 **CUM_GPA**: Actual CUM_GPA as of the term the course was taken.  
 **DIV**: The division (science, humanities, etc.) of the SUBJECT.  
 **ANON_INSTR_ID**: Anonymized instructor ID. I haven’t used this field much yet.  
-**TERM**: Term the course was taken  
+**TERM**: Term the course was taken. This reaches TERM=60, which is also the minimum TERM for the ADMIT_TERM field in the student-record table.  
