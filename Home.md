@@ -50,6 +50,7 @@ These functions all run on synthetic data provided with this project, but may in
 This includes one-time information about a student: major, gender, etc. This is one line per student.  
 **ANONID**: Anonymous ID of the student, used to merge with columns of the student course table.    
 **ADMIT_TERM**: Term of admission. Terms are have be re-numbered to preserve anonymity. The same consistent numbering convention is used for all “TERM” fields. These TERMS go back to TERM=53. 
+
 **HSGPA**:  HSGPA as recomputed by admissions. Note that this contains ‘0’ as well, whose meaning is unclear.  
 **LAST_ACT_MATH_SCORE**: ACT Math Score.  
 **LAST_ACT_ENGL_SCORE**: “”  
@@ -63,7 +64,6 @@ This includes one-time information about a student: major, gender, etc. This is 
 **MAJOR2_DESCR**: Full name of second undergraduate major degree.  
 **MAJOR3_DESCR**: Full name of third undergraduate major degree.  
 **MAJOR1_TERM**: The term that MAJOR1 was received, otherwise NA. Degree data become incomplete before TERM 80. Note that degree information goes back to at least TERM 10.
-
 **MAJOR2_TERM**: The term that MAJOR2 was received, otherwise NA.  
 **MAJOR3_TERM**: The term that MAJOR3 was received, otherwise NA.  
 **MAJOR1_DEPT**: The department that awarded MAJOR1. This collapses some rare majors and may be preferable for anonymity.  
